@@ -74,7 +74,7 @@ def main(spec_path):
             page.wait_for_timeout(300)
             png = os.path.join(tmp, f"s{i}.png")
             page.screenshot(path=png)
-            audio, sr = k.create(sc["say"], voice=VOICE, speed=1.0, lang="en-us")
+            audio, sr = k.create(sc["say"], voice=VOICE, speed=float(os.environ.get("SBL_SPEED", "1.0")), lang="en-us")
             wav = os.path.join(tmp, f"v{i}.wav")
             sf.write(wav, audio, sr)
             D = round(len(audio) / sr + 0.9, 2)
