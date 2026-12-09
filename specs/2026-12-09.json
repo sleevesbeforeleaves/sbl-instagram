@@ -1,6 +1,22 @@
-{"out": "videos/2026-12-09.mp4", "scenes": [
- {"html": "<h1>He who controls<br>the cards...</h1><img class=\"art\" src=\"ART:sandworm-cards\">", "say": "He who controls the cards... controls game night."},
- {"html": "<h1>Shipping fees?<br>Wallet-killer.</h1><div class=\"sub\">Fear is the mind-killer.<br>Fees are worse.</div>", "say": "Fear is the mind-killer. Shipping fees? The wallet-killer."},
- {"html": "<h1>Free shipping<br>over $50</h1><img class=\"art\" src=\"ART:speedy-box\"><div class=\"sub\">Ships in 1-2 business days</div>", "say": "So we ship free over fifty dollars, out the door in one to two business days."},
- {"html": "<h1>The cards<br>must flow.</h1><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"pill\">So will your<br>friends' tears</div>", "say": "Singles, sealed and graded, at sleeves before leaves dot com. The cards must flow... and so will your friends' tears."}
-]}
+{
+ "out": "videos/2026-12-09.mp4",
+ "music": "desert",
+ "scenes": [
+  {
+   "html": "<h1>He who controls<br>the cards...</h1><img class=\"art\" src=\"ART:sandworm-cards\">",
+   "say": "He who controls the cards... controls game night."
+  },
+  {
+   "html": "<h1>Shipping fees?<br>Wallet-killer.</h1><div class=\"sub\">Fear is the mind-killer.<br>Fees are worse.</div>",
+   "say": "Fear is the mind-killer. Shipping fees? The wallet-killer."
+  },
+  {
+   "html": "<h1>Free shipping<br>over $50</h1><img class=\"art\" src=\"ART:speedy-box\"><div class=\"sub\">Ships in 1-2 business days</div>",
+   "say": "So we ship free over fifty dollars, out the door in one to two business days."
+  },
+  {
+   "html": "<h1>The cards<br>must flow.</h1><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"pill\">So will your<br>friends' tears</div>",
+   "say": "Singles, sealed and graded, at sleeves before leaves dot com. The cards must flow... and so will your friends' tears."
+  }
+ ]
+}
