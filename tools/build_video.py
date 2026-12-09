@@ -93,7 +93,7 @@ def main(spec_path):
         sys.path.insert(0, HERE); import music
         dur = float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {tmp}/aud.wav", shell=True))
         music.make(style, dur + 1, f"{tmp}/music.wav")
-        run(f'ffmpeg -y -loglevel error -i {tmp}/aud.wav -i {tmp}/music.wav -filter_complex "[1:a]volume=0.16,afade=t=in:d=1.0,afade=t=out:st={max(0,dur-1.5):.2f}:d=1.5[m];[0:a]volume=1.0[v];[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" -map "[a]" -ar 44100 {tmp}/mix.wav')
+        run(f'ffmpeg -y -loglevel error -i {tmp}/aud.wav -i {tmp}/music.wav -filter_complex "[1:a]volume=0.055,afade=t=in:d=1.0,afade=t=out:st={max(0,dur-1.5):.2f}:d=1.5[m];[0:a]volume=1.0[v];[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" -map "[a]" -ar 44100 {tmp}/mix.wav')
         run(f"mv {tmp}/mix.wav {tmp}/aud.wav")
     run(f"ffmpeg -y -loglevel error -i {tmp}/vid.mp4 -i {tmp}/aud.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -shortest {out}.part.mp4 && mv {out}.part.mp4 {out}")
     print("wrote", out)
