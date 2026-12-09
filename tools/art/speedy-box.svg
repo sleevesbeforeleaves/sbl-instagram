@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<ellipse cx="460" cy="520" rx="240" ry="16" fill="#000" opacity=".2"/>
+<g stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".85"><path d="M40 230h170"/><path d="M80 300h140"/><path d="M30 370h180"/><path d="M90 440h120"/></g>
+<rect x="330" y="110" width="70" height="100" rx="8" fill="#e53935" stroke="#fff" stroke-width="4" transform="rotate(-14 365 160)"/>
+<rect x="400" y="140" width="70" height="100" rx="8" fill="#1e88e5" stroke="#fff" stroke-width="4" transform="rotate(6 435 160)"/>
+<rect x="470" y="110" width="70" height="100" rx="8" fill="#fdd835" stroke="#fff" stroke-width="4" transform="rotate(-4 505 160)"/>
+<rect x="540" y="140" width="70" height="100" rx="8" fill="#8e24aa" stroke="#fff" stroke-width="4" transform="rotate(12 575 160)"/>
+<rect x="370" y="110" width="70" height="100" rx="8" fill="#43a047" stroke="#fff" stroke-width="4" transform="rotate(18 405 160)"/>
+<rect x="500" y="140" width="70" height="100" rx="8" fill="#ff7043" stroke="#fff" stroke-width="4" transform="rotate(-18 535 160)"/>
+<path d="M270 230h400v260H270z" fill="#c68642" stroke="#8d5524" stroke-width="6"/>
+<path d="M270 230l-50-60h400l50 60z" fill="#deb887" stroke="#8d5524" stroke-width="6"/>
+<path d="M670 230l40-70" stroke="#8d5524" stroke-width="6"/>
+<rect x="440" y="230" width="60" height="260" fill="#e8c38e"/>
+<rect x="310" y="330" width="110" height="70" rx="8" fill="#fff"/><path d="M325 352h80M325 372h60" stroke="#999" stroke-width="6"/>
+<path d="M560 300l40 40 70-80" fill="none" stroke="#43a047" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
