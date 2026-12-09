@@ -4,7 +4,7 @@
 Usage: python3 tools/build_video.py spec.json
 spec.json: {"out": "videos/2026-12-09.mp4",
             "scenes": [{"html": "<h1>..</h1>", "say": "narration text"}, ...]}
-Available CSS classes inside "html": h1, .sub, .big, .card (white card; use with .big/.sub/.fine), .pill, .chips>span, .fine
+Illustrations: <img class="art" src="ART:card-mountain"> (also golden-ring-card, nerd-hauling, closet-pile; files in tools/art/*.svg, add more as needed). Available CSS classes inside "html": .art (illustration, ~700px wide, centered), h1, .sub, .big, .card (white card; use with .big/.sub/.fine), .pill, .chips>span, .fine
 Needs: ffmpeg, playwright (python), pip packages kokoro-onnx + soundfile (installed automatically).
 The Kokoro model files are downloaded from GitHub releases on first use (about 350 MB).
 """
@@ -29,6 +29,7 @@ h1{font-size:112px;line-height:1.05;font-weight:800;letter-spacing:-3px}
 .card .big{color:#2e7d32}.card .sub{color:#444}
 .pill{display:inline-block;background:#fff;color:#2e7d32;font-size:60px;font-weight:800;border-radius:999px;padding:26px 54px;margin-top:44px}
 .chips{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:34px}.chips span{background:rgba(255,255,255,.18);border-radius:999px;padding:12px 26px;font-size:34px;font-weight:600}
+.art{display:block;width:760px;max-width:90%;margin:30px auto 0;filter:drop-shadow(0 10px 24px rgba(0,0,0,.35))}
 .fine{font-size:30px;color:#777;margin-top:26px}
 </style></head><body>
 <div class="brand"><img src="EMBLEM"><span>Sleeves Before Leaves</span></div>
@@ -66,7 +67,7 @@ def main(spec_path):
         br = pw.chromium.launch()
         page = br.new_page(viewport={"width": 1080, "height": 1920})
         for i, sc in enumerate(spec["scenes"]):
-            html = TEMPLATE.replace("EMBLEM", "file://" + emblem).replace("BODY", sc["html"])
+            html = TEMPLATE.replace("EMBLEM", "file://" + emblem).replace("BODY", __import__("re").sub(r"ART:([a-z0-9-]+)", lambda m: "file://" + os.path.join(os.path.dirname(os.path.abspath(__file__)), "art", m.group(1) + ".svg"), sc["html"]))
             hp = os.path.join(tmp, f"s{i}.html")
             open(hp, "w").write(html)
             page.goto("file://" + hp)

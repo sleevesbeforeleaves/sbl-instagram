@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560"><ellipse cx="400" cy="530" rx="340" ry="18" fill="#000" opacity=".2"/>
+<g><rect x="380" y="250" width="330" height="190" rx="14" fill="#6d4c41"/>
+<g stroke="#fff" stroke-width="3"><rect x="410" y="130" width="64" height="90" rx="6" fill="#e53935" transform="rotate(-12 440 175)"/><rect x="490" y="100" width="64" height="90" rx="6" fill="#1e88e5" transform="rotate(8 520 145)"/><rect x="570" y="140" width="64" height="90" rx="6" fill="#fdd835" transform="rotate(-6 600 185)"/><rect x="450" y="190" width="64" height="90" rx="6" fill="#8e24aa" transform="rotate(14 480 235)"/><rect x="540" y="195" width="64" height="90" rx="6" fill="#43a047" transform="rotate(-16 570 240)"/><rect x="630" y="200" width="64" height="90" rx="6" fill="#ff7043" transform="rotate(10 660 245)"/></g>
+<circle cx="560" cy="470" r="52" fill="#212121"/><circle cx="560" cy="470" r="20" fill="#9e9e9e"/></g>
+<g><circle cx="190" cy="170" r="62" fill="#ffcc80"/><path d="M130 150q10-70 70-66q50 4 56 56q-40-30-126 10z" fill="#4e342e"/>
+<g fill="none" stroke="#212121" stroke-width="8"><circle cx="168" cy="172" r="22"/><circle cx="216" cy="172" r="22"/><path d="M190 172h4"/></g>
+<circle cx="168" cy="172" r="6" fill="#212121"/><circle cx="216" cy="172" r="6" fill="#212121"/>
+<path d="M165 205q25 22 50 0" fill="none" stroke="#212121" stroke-width="7" stroke-linecap="round"/>
+<rect x="135" y="232" width="110" height="170" rx="26" fill="#1565c0"/><text x="190" y="330" font-size="44" font-family="sans-serif" fill="#fff" text-anchor="middle" font-weight="800">LVL 99</text>
+<rect x="150" y="400" width="34" height="110" rx="12" fill="#37474f"/><rect x="198" y="400" width="34" height="110" rx="12" fill="#37474f"/>
+<path d="M240 280L390 330" stroke="#1565c0" stroke-width="34" stroke-linecap="round"/></g></svg>
