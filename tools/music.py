@@ -18,7 +18,21 @@ def put(buf, start, sig):
 def make(style="chiptune", seconds=40, path="music.wav"):
     n_total = int(seconds * SR); buf = np.zeros(n_total + SR)
     prog = [(57, [0, 3, 7]), (53, [0, 4, 7]), (48, [0, 4, 7]), (55, [0, 4, 7])]  # Am F C G
-    if style == "chiptune":
+    if style == "calm":
+        bpm = 60; beat = 60 / bpm; bars = int(seconds / (beat * 4)) + 1
+        chords = [(48, [0, 4, 7, 11]), (45, [0, 3, 7, 10]), (53, [0, 4, 7, 11]), (55, [0, 4, 7, 10])]  # Cmaj7 Am7 Fmaj7 G7
+        pent = [0, 2, 4, 7, 9]
+        for b in range(bars):
+            root, ch = chords[b % 4]; t0 = b * beat * 4; n = int(beat * 4 * SR)
+            pad = sum(np.sin(2 * np.pi * hz(root + 12 + c) * np.arange(n) / SR) for c in ch) / len(ch)
+            put(buf, t0, 0.5 * pad * env(n, a=1.4, r=1.6))
+            put(buf, t0, 0.35 * np.sin(2 * np.pi * hz(root - 12) * np.arange(n) / SR) * env(n, a=0.8, r=1.6))
+            rng = np.random.RandomState(b)
+            for i in range(4):
+                m = int(2.2 * SR); note = root + 24 + pent[rng.randint(0, 5)]
+                tt = np.arange(m) / SR
+                put(buf, t0 + i * beat + 0.5 * (i % 2), 0.22 * np.sin(2 * np.pi * hz(note) * tt) * np.exp(-tt * 2.2) * env(m, a=0.01, r=0.3))
+    elif style == "chiptune":
         bpm = 132; beat = 60 / bpm; step = beat / 2; bars = int(seconds / (beat * 4)) + 1
         for b in range(bars):
             root, ch = prog[b % 4]; t0 = b * beat * 4
