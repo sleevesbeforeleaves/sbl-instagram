@@ -13,7 +13,7 @@ import json, os, subprocess, sys, shutil, tempfile, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL_DIR = os.environ.get("KOKORO_DIR", "/tmp/kokoro")
 BASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
-VOICE = os.environ.get("SBL_VOICE", "af_heart")
+VOICE = os.environ.get("SBL_VOICE", "am_michael")
 
 TEMPLATE = """<!doctype html><html><head><meta charset="utf-8"><style>
 *{box-sizing:border-box;margin:0}
