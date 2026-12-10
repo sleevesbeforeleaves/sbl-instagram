@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-10.mp4",
+ "music": "cyber",
+ "scenes": [
+  {
+   "html": "<h1>Your closet<br>has a glitch.</h1><img class=\"art\" src=\"ART:closet-pile\">",
+   "say": "Something is wrong with your closet. It's ten thousand bulk cards."
+  },
+  {
+   "html": "<h1>Red pill<br>or blue pill?</h1><img class=\"art\" src=\"ART:red-blue-pill\">",
+   "say": "Blue pill, the pile stays forever. Red pill, we pay you."
+  },
+  {
+   "html": "<div class=\"card\"><div class=\"sub\">Per 1,000 bulk cards</div><div class=\"big\" style=\"font-size:150px;line-height:1.1\">$6 cash<br>$7 credit</div><div class=\"fine\">Cards $3+: 65% cash or 70% store credit.<br>Final offer depends on condition.</div></div>",
+   "say": "Six dollars per thousand cash, or seven in store credit."
+  },
+  {
+   "html": "<h1>There is<br>no spoon.</h1><div class=\"sub\">Only a deck that makes<br>your friends cry.</div><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"pill\">We buy bulk too</div>",
+   "say": "Spend it on singles, sealed and graded at sleeves before leaves dot com. There is no spoon. Only a deck that makes your friends cry."
+  }
+ ]
+}
