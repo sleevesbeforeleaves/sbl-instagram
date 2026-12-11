@@ -8,11 +8,11 @@
   },
   {
    "html": "<h1>Deck,<br>ASSEMBLE.</h1><img class=\"art\" src=\"ART:gem-cards\"><div class=\"sub\">Rip packs. Then paste your<br>decklist into our FREE<br>deck optimizer.</div>",
-   "say": "So you build yours. Rip some packs, then paste your list into our free optimizer."
+   "say": "So you build yours. Crack a few packs, then toss your list into our free optimizer."
   },
   {
-   "html": "<h1>Budget build?<br>Full foil flex?</h1><img class=\"art\" src=\"ART:card-mountain\"><div class=\"sub\">It picks from every<br>single we've got.<br>Cheapest, foil or non-foil.</div>",
-   "say": "Budget build? Cheapest copies. Showing off? All foils. It picks from every single we've got."
+   "html": "<h1>Broke?<br>Or flexing?</h1><img class=\"art\" src=\"ART:card-mountain\"><div class=\"sub\">It picks from every<br>single we've got.<br>Cheapest, foil or non-foil.</div>",
+   "say": "Short on cash? It grabs you the cheapest copies. Wanna show off? Go full foil."
   },
   {
    "html": "<h1>Post-credits<br>scene:</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"sub\">Your friend. Still crying.</div><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded = pure flex</span></div><div class=\"sub\" style=\"font-size:40px\">Free shipping over $50</div>",
