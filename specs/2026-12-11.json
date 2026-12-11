@@ -4,19 +4,19 @@
  "scenes": [
   {
    "html": "<h1>Your nerd friends<br>built a deck.</h1><div class=\"sub\">Adorable.</div><img class=\"art\" src=\"ART:nerd-hauling\">",
-   "say": "Your nerd friends built a deck for game night. Adorable."
+   "say": "Your nerd friends built a deck. Adorable."
   },
   {
-   "html": "<h1>Deck,<br>ASSEMBLE.</h1><img class=\"art\" src=\"ART:gem-cards\"><div class=\"sub\">Your ultimate deck.<br>Singles. Sealed. Graded.</div>",
-   "say": "So you assemble your ultimate deck, with singles, sealed and graded cards from sleeves before leaves dot com."
+   "html": "<h1>Deck,<br>ASSEMBLE.</h1><img class=\"art\" src=\"ART:gem-cards\"><div class=\"sub\">Rip packs. Grab singles.<br>Tune it with our FREE<br>deck optimizer.</div>",
+   "say": "So you build yours. Rip packs, grab singles, and tune it with our free deck optimizer."
   },
   {
-   "html": "<h1>I am<br>inevitable.</h1><img class=\"art\" src=\"ART:speedy-box\"><div class=\"sub\">Free shipping over $50<br>Ships in 1-2 business days</div>",
-   "say": "Free shipping over fifty dollars. You are... inevitable."
+   "html": "<h1>I am<br>inevitable.</h1><img class=\"art\" src=\"ART:speedy-box\"><div class=\"sub\">Free shipping over $50<br>Graded cards: pure flex</div>",
+   "say": "Free shipping over fifty dollars. Graded cards? Pure flex. You are... inevitable."
   },
   {
    "html": "<h1>Post-credits<br>scene:</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"sub\">Your friend. Still crying.</div><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div>",
-   "say": "Sleeves Before Leaves. Stay for the post-credits scene. Your friend... still crying."
+   "say": "Sleeves before leaves dot com. Post-credits scene: your friend... still crying."
   }
  ]
 }
