@@ -15,8 +15,8 @@
    "say": "Short on cash? It grabs you the cheapest copies. Wanna show off? Go full foil."
   },
   {
-   "html": "<h1>Post-credits<br>scene:</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"sub\">Your friend. Still crying.</div><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded = pure flex</span></div><div class=\"sub\" style=\"font-size:40px\">Free shipping over $50</div>",
-   "say": "Graded? Pure flex. Sleeves Before Leaves. Post-credits scene: your friend... still crying."
+   "html": "<h1>Post-credits<br>scene:</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"sub\">Your friend. Still crying.</div><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\" style=\"font-size:40px\">Free shipping over $50</div>",
+   "say": "Sleeves before leaves dot com. Stay for the post-credits scene. Your friend... still crying."
   }
  ],
  "voice": "bm_george"
