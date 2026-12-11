@@ -7,8 +7,8 @@
    "say": "Your nerd friends built a deck for game night. Adorable."
   },
   {
-   "html": "<h1>Deck,<br>ASSEMBLE.</h1><img class=\"art\" src=\"ART:gem-cards\"><div class=\"sub\">Singles. Sealed. Graded.</div>",
-   "say": "So you assemble. Singles, sealed and graded. Every power gem in the universe."
+   "html": "<h1>Deck,<br>ASSEMBLE.</h1><img class=\"art\" src=\"ART:gem-cards\"><div class=\"sub\">Your ultimate deck.<br>Singles. Sealed. Graded.</div>",
+   "say": "So you assemble your ultimate deck, with singles, sealed and graded cards from sleeves before leaves dot com."
   },
   {
    "html": "<h1>I am<br>inevitable.</h1><img class=\"art\" src=\"ART:speedy-box\"><div class=\"sub\">Free shipping over $50<br>Ships in 1-2 business days</div>",
@@ -16,7 +16,7 @@
   },
   {
    "html": "<h1>Post-credits<br>scene:</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"sub\">Your friend. Still crying.</div><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div>",
-   "say": "Sleeves before leaves dot com. Stay for the post-credits scene. Your friend... still crying."
+   "say": "Sleeves Before Leaves. Stay for the post-credits scene. Your friend... still crying."
   }
  ]
 }
