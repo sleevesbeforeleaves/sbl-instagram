@@ -19,7 +19,7 @@ img.art{position:absolute;top:330px;left:90px;width:900px;filter:drop-shadow(0 1
 <img class=art src="file:///home/claude/sbl-instagram/tools/art/smug-nerd.svg">
 <div class=punch>Resistance<br>is futile.</div>
 <div class=chips>Singles • Sealed • Graded</div>
-<div class=offer>Sell us cards: 70% in store credit (vs 65% cash) on $3+ cards.<br>Final offer depends on condition.</div>
+<div class=offer>Sell us cards: 70% in store credit (vs 65% cash) on $5+ cards.<br>Final offer depends on condition.</div>
 <div class=foot>sleevesbeforeleaves.com</div>
 </body></html>"""
 open('/tmp/p.html','w').write(H)

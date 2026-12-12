@@ -11,7 +11,7 @@
    "say": "Blue pill, the pile stays forever. Red pill, we pay you."
   },
   {
-   "html": "<div class=\"card\"><div class=\"sub\">Per 1,000 bulk cards</div><div class=\"big\" style=\"font-size:150px;line-height:1.1\">$6 cash<br>$7 credit</div><div class=\"fine\">Cards $3+: 65% cash or 70% store credit.<br>Final offer depends on condition.</div></div>",
+   "html": "<div class=\"card\"><div class=\"sub\">Per 1,000 bulk cards</div><div class=\"big\" style=\"font-size:150px;line-height:1.1\">$6 cash<br>$7 credit</div><div class=\"fine\">Cards $5+: 65% cash or 70% store credit.<br>Final offer depends on condition.</div></div>",
    "say": "Six dollars per thousand cash, or seven in store credit."
   },
   {
