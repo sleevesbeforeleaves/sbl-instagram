@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-12.mp4",
+ "music": "calm",
+ "scenes": [
+  {
+   "html": "<h1>Tip toein'<br>with my cards</h1><div class=\"sub\">2 a.m. Fresh box. Shh.</div><img class=\"art\" src=\"ART:tiptoe-nerd\">",
+   "say": "Two a.m. Fresh box of cards. Shh."
+  },
+  {
+   "html": "<h1>Stealth check:<br>natural 20.</h1><img class=\"art\" src=\"ART:sleeping-dog-stairs\"><div class=\"sub\">Past the dog.<br>Past the creaky stair.<br>Past Mom, who said<br>\"no more cards.\"</div>",
+   "say": "I sneak past the dog, skip the creaky stair, and slip by Mom. She said no more cards."
+  },
+  {
+   "html": "<h1>Crack packs.<br>Grab singles.</h1><img class=\"art\" src=\"ART:gem-cards\"><div class=\"sub\">Then toss your list into our<br>FREE decklist optimizer.</div>",
+   "say": "Then I crack the packs, grab singles, and toss my list in the free optimizer."
+  },
+  {
+   "html": "<h1>Then make your<br>friends cry.</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\" style=\"font-size:40px\">Free shipping over $50</div>",
+   "say": "Sleeves before leaves dot com. Then tiptoe into game night and make your friends cry."
+  }
+ ]
+}
