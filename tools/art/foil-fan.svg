@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<defs>
+<linearGradient id="h1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff80ab"/><stop offset=".33" stop-color="#ffd54f"/><stop offset=".66" stop-color="#69f0ae"/><stop offset="1" stop-color="#40c4ff"/></linearGradient>
+<linearGradient id="h2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b388ff"/><stop offset=".5" stop-color="#40c4ff"/><stop offset="1" stop-color="#69f0ae"/></linearGradient>
+<linearGradient id="h3" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffd54f"/><stop offset=".5" stop-color="#ff80ab"/><stop offset="1" stop-color="#b388ff"/></linearGradient>
+<radialGradient id="g"><stop offset="0" stop-color="#fffde7" stop-opacity=".9"/><stop offset="1" stop-color="#fffde7" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="400" cy="300" rx="340" ry="240" fill="url(#g)"/>
+<g stroke="#fff" stroke-width="7">
+<g transform="rotate(-36 400 520)"><rect x="330" y="120" width="140" height="200" rx="14" fill="url(#h2)"/></g>
+<g transform="rotate(-18 400 520)"><rect x="330" y="120" width="140" height="200" rx="14" fill="url(#h3)"/></g>
+<g transform="rotate(0 400 520)"><rect x="330" y="120" width="140" height="200" rx="14" fill="url(#h1)"/></g>
+<g transform="rotate(18 400 520)"><rect x="330" y="120" width="140" height="200" rx="14" fill="url(#h2)"/></g>
+<g transform="rotate(36 400 520)"><rect x="330" y="120" width="140" height="200" rx="14" fill="url(#h3)"/></g>
+</g>
+<g fill="#fff" opacity=".55"><path d="M345 300l110-150 10 8-110 150z"/></g>
+<g fill="#fffde7"><path d="M400 40l10 30 30 10-30 10-10 30-10-30-30-10 30-10z"/><path d="M120 200l7 20 20 7-20 7-7 20-7-20-20-7 20-7z"/><path d="M680 190l7 20 20 7-20 7-7 20-7-20-20-7 20-7z"/><path d="M230 70l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/><path d="M590 80l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/></g>
+<rect x="300" y="430" width="200" height="56" rx="28" fill="#fff"/><text x="400" y="468" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="30" fill="#6a1b9a" text-anchor="middle">ALL FOIL</text>
+</svg>

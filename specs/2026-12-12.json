@@ -3,20 +3,21 @@
  "music": "calm",
  "scenes": [
   {
-   "html": "<h1>Tip toein'<br>with my cards</h1><div class=\"sub\">2 a.m. Fresh box.</div><img class=\"art\" src=\"ART:tiptoe-nerd\">",
-   "say": "Two a.m. Tiptoeing, tiptoeing with my cards."
+   "html": "<img src=\"ART:sparkle-bg\" style=\"position:absolute;inset:0;width:100%;height:100%;z-index:-1\"><h1>Tip toein'<br>with my cards</h1><img class=\"art\" src=\"ART:imp-foil\" style=\"width:900px\">",
+   "shh": true,
+   "say": "Tiptoeing, tiptoeing with my cards. Gotta show off the shine."
   },
   {
-   "html": "<h1>Tip toein'<br>past Mom.</h1><img class=\"art\" src=\"ART:sleeping-dog-stairs\"><div class=\"sub\">Past the dog.<br>Past the creaky stair.<br>Past Mom, who said<br>\"no more cards.\"</div>",
-   "say": "Tiptoeing past the dog, past the creaky stair, past Mom, who said no more cards."
+   "html": "<img src=\"ART:sparkle-bg\" style=\"position:absolute;inset:0;width:100%;height:100%;z-index:-1\"><h1>All foils.<br>All sparkle.</h1><img class=\"art\" src=\"ART:foil-fan\"><div class=\"sub\">Crack packs. Grab singles.<br>Pick foils in our FREE<br>decklist optimizer.</div>",
+   "say": "So I crack some packs, grab singles, and hit our free optimizer. All foils, baby."
   },
   {
-   "html": "<h1>Tip toein'<br>open packs.</h1><img class=\"art\" src=\"ART:gem-cards\"><div class=\"sub\">Grab singles. Then toss your list<br>into our FREE decklist optimizer.</div>",
-   "say": "Then I'm tiptoeing open my packs, grabbing singles, and hitting the free optimizer."
+   "html": "<img src=\"ART:sparkle-bg\" style=\"position:absolute;inset:0;width:100%;height:100%;z-index:-1\"><h1>Tip toein'<br>to game night.</h1><img class=\"art\" src=\"ART:imp-foil\" style=\"width:900px\"><div class=\"sub\">Flash the foil. Say nothing.</div>",
+   "say": "Then I tiptoe into game night, flash the foil, and say nothing."
   },
   {
-   "html": "<h1>Then make your<br>friends cry.</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\" style=\"font-size:38px;margin-top:24px\">Selling cards worth $5+?<br>65% cash or 70% store credit.</div><div class=\"sub\" style=\"font-size:28px;opacity:.8\">Final offer depends on condition.</div>",
-   "say": "Sleeves before leaves dot com. Then tiptoe into game night and make your friends cry."
+   "html": "<img src=\"ART:sparkle-bg\" style=\"position:absolute;inset:0;width:100%;height:100%;z-index:-1\"><h1>Then make your<br>friends cry.</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\" style=\"font-size:38px;margin-top:24px\">Selling cards worth $5+?<br>65% cash or 70% store credit.</div><div class=\"sub\" style=\"font-size:28px;opacity:.8\">Final offer depends on condition.</div>",
+   "say": "Sleeves before leaves dot com. Then go make your friends cry at game night."
   }
  ]
 }

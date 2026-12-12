@@ -75,6 +75,18 @@ def main(spec_path):
             png = os.path.join(tmp, f"s{i}.png")
             page.screenshot(path=png)
             audio, sr = k.create(sc["say"], voice=VOICE, speed=float(os.environ.get("SBL_SPEED", "1.0")), lang="en-us")
+            if sc.get("shh"):
+                # TTS reads "shh" as letters, so synthesize a real hushing "shhh" (band-passed noise) before the line
+                import numpy as np
+                n = int(sr * 0.75)
+                nspec = np.fft.rfft(np.random.default_rng(7).standard_normal(n))
+                f = np.fft.rfftfreq(n, 1 / sr)
+                nspec *= np.exp(-((f - 3200) / 1400) ** 2)
+                shh = np.fft.irfft(nspec, n)
+                t = np.linspace(0, 1, n)
+                shh *= np.minimum(1, t / 0.15) * np.minimum(1, (1 - t) / 0.35)
+                shh = shh / np.abs(shh).max() * 0.22 * float(np.abs(audio).max() or 1)
+                audio = np.concatenate([shh.astype(audio.dtype), np.zeros(int(sr * 0.2), audio.dtype), audio])
             wav = os.path.join(tmp, f"v{i}.wav")
             sf.write(wav, audio, sr)
             D = round(len(audio) / sr + 0.9, 2)
