@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-13.mp4",
+ "music": "adventure",
+ "scenes": [
+  {
+   "html": "<h1>Pop quiz,<br>nerds.</h1><div class=\"sub\">What year did<br>Magic: The Gathering<br>first come out?</div><img class=\"art\" src=\"ART:gem-cards\">",
+   "say": "Pop quiz, nerds. What year did Magic: The Gathering first come out?"
+  },
+  {
+   "html": "<h1>Hold onto<br>your sleeves.</h1><div class=\"sub\">Hint: same summer dinosaurs<br>took over the movies.</div><img class=\"art\" src=\"ART:dino-shuffle\"><div class=\"sub\" style=\"font-size:40px\">(He still can't shuffle.)</div>",
+   "say": "Hint: same summer the dinosaurs took over the movies. Hold onto your sleeves."
+  },
+  {
+   "html": "<h1>Thinking?<br>Build a deck.</h1><img class=\"art\" src=\"ART:nerd-hauling\"><div class=\"sub\">Crack packs. Grab singles.<br>Dial it in with our FREE<br>decklist optimizer.</div>",
+   "say": "While you think, crack some packs, grab singles, and hit our free optimizer."
+  },
+  {
+   "html": "<div class=\"sub\" style=\"margin-top:0\">Answer:</div><div class=\"big\">1993</div><h1 style=\"font-size:92px\">Now make your<br>friends cry.</h1><img class=\"art\" src=\"ART:crying-nerd\" style=\"width:620px\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\" style=\"font-size:36px;margin-top:20px\">Selling $5+ cards? 70% store credit<br>vs 65% cash. Final offer depends on condition.</div>",
+   "say": "Nineteen ninety three! Sleeves before leaves dot com. Then go make your friends cry at game night."
+  }
+ ]
+}
