@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<!-- a sea of bulk cards with a big fin made of stacked cards circling a tiny box -->
+<rect x="0" y="300" width="800" height="260" fill="#1565c0"/>
+<path d="M0 300q50-30 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0v30H0z" fill="#1e88e5"/>
+<!-- floating cards in the sea -->
+<g stroke="#fff" stroke-width="4">
+<rect x="40" y="380" width="60" height="84" rx="7" fill="#e53935" transform="rotate(-20 70 422)"/>
+<rect x="150" y="440" width="60" height="84" rx="7" fill="#fdd835" transform="rotate(15 180 482)"/>
+<rect x="640" y="400" width="60" height="84" rx="7" fill="#43a047" transform="rotate(22 670 442)"/>
+<rect x="710" y="470" width="60" height="84" rx="7" fill="#8e24aa" transform="rotate(-10 740 512)"/>
+<rect x="560" y="470" width="60" height="84" rx="7" fill="#ff7043" transform="rotate(-30 590 512)"/>
+<rect x="260" y="470" width="60" height="84" rx="7" fill="#26c6da" transform="rotate(8 290 512)"/>
+</g>
+<!-- the fin: layered card shapes -->
+<path d="M420 310 C440 200 500 110 600 70 C570 150 580 240 640 310 Z" fill="#78909c" stroke="#fff" stroke-width="6"/>
+<path d="M460 310 C475 230 520 160 585 120" stroke="#fff" stroke-width="5" fill="none" opacity=".7"/>
+<path d="M500 310 C510 250 540 200 585 170" stroke="#fff" stroke-width="5" fill="none" opacity=".7"/>
+<path d="M545 310 C550 270 565 240 590 220" stroke="#fff" stroke-width="5" fill="none" opacity=".7"/>
+<!-- splash -->
+<g fill="#fff" opacity=".9"><circle cx="410" cy="300" r="10"/><circle cx="395" cy="285" r="6"/><circle cx="655" cy="300" r="10"/><circle cx="672" cy="284" r="6"/></g>
+<!-- tiny, way too small box bobbing on the water -->
+<g transform="rotate(-8 190 300)">
+<path d="M140 270h100v60H140z" fill="#c68642" stroke="#8d5524" stroke-width="5"/>
+<path d="M140 270l-18-22h136l-18 22z" fill="#deb887" stroke="#8d5524" stroke-width="5"/>
+<rect x="160" y="236" width="24" height="34" rx="3" fill="#e53935" stroke="#fff" stroke-width="2"/>
+<rect x="186" y="232" width="24" height="34" rx="3" fill="#1e88e5" stroke="#fff" stroke-width="2"/>
+</g>
+<!-- worried motion marks near the box -->
+<g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M95 230l-20-15"/><path d="M90 260h-26"/><path d="M270 222l18-16"/></g>
+<text x="190" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="44" fill="#fff">uh oh.</text>
+</svg>

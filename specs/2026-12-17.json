@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-17.mp4",
+ "music": "spooky",
+ "scenes": [
+  {
+   "html": "<h1>It started<br>with one pack.</h1><img class=\"art\" src=\"ART:card-mountain\">",
+   "say": "It started with one pack. Now the commons are everywhere."
+  },
+  {
+   "html": "<h1>Under the bed.<br>In the bathtub.</h1><img class=\"art\" src=\"ART:card-fin\"><div class=\"sub\">Your cat lives in<br>a card fort now.</div>",
+   "say": "Under the bed. In the bathtub. Your cat lives in a card fort now."
+  },
+  {
+   "html": "<h1>Gonna need<br>a bigger box.</h1><div class=\"card\"><div class=\"sub\">Bulk under $5</div><div class=\"big\">$7</div><div class=\"sub\">per 1,000 in store credit<br>or $6 cash</div><div class=\"fine\">$5+ cards &amp; collections: 70% credit or 65% cash.<br>Final offer depends on condition.</div></div>",
+   "say": "You're gonna need a bigger box. Or just sell us the pile for store credit."
+  },
+  {
+   "html": "<h1>Then make your<br>friends cry.</h1><img class=\"art\" src=\"ART:crying-nerd\" style=\"width:620px\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"pill\">We buy bulk too</div>",
+   "say": "Grab singles and packs at sleeves before leaves dot com. Then go make your friends cry at game night."
+  }
+ ]
+}
