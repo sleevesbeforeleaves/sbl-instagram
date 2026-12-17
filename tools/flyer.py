@@ -22,7 +22,7 @@ h1{{font-size:92px;line-height:1.02;margin:0;font-weight:900}} h2{{margin:0;font
 <h2>Destroy your opponents.<br>Look fabulous doing it.</h2>
 <div class="list">{rows}</div>
 <div class="more">…plus new singles. Your rivals have been warned.</div>
-<div class="ft">Singles • Sealed • Graded • Free shipping over $50<b>sleevesbeforeleaves.com</b><div class="s">Prices and stock as of Dec 10, 2026. They can change.</div></div>
+<div class="ft">Singles • Sealed • Graded • Free shipping over $500<b>sleevesbeforeleaves.com</b><div class="s">Prices and stock as of Dec 10, 2026. They can change.</div></div>
 </body>'''
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1350}); pg.set_content(html); pg.wait_for_timeout(300)
