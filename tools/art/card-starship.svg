@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<rect x="20" y="20" width="760" height="520" rx="40" fill="#1a1440"/>
+<g fill="#fff"><circle cx="90" cy="80" r="4"/><circle cx="200" cy="140" r="3"/><circle cx="680" cy="90" r="5"/><circle cx="720" cy="230" r="3"/><circle cx="120" cy="420" r="4"/><circle cx="600" cy="470" r="3"/><circle cx="420" cy="70" r="3"/><circle cx="300" cy="480" r="4"/><circle cx="700" cy="400" r="4"/><circle cx="60" cy="250" r="3"/></g>
+<!-- speed lines -->
+<g stroke="#80deea" stroke-width="8" stroke-linecap="round" opacity=".7"><path d="M60 300h150"/><path d="M90 340h120"/><path d="M50 380h140"/><path d="M110 260h90"/></g>
+<!-- engine glow -->
+<ellipse cx="225" cy="320" rx="40" ry="55" fill="#4dd0e1" opacity=".55"/><ellipse cx="230" cy="320" rx="22" ry="34" fill="#e0f7fa"/>
+<!-- ship body made of cards -->
+<g stroke="#fff" stroke-width="5">
+<rect x="240" y="250" width="300" height="140" rx="16" fill="#43a047"/>
+<path d="M540 250l150 70l-150 70z" fill="#fdd835"/>
+<rect x="300" y="160" width="160" height="100" rx="12" fill="#e53935" transform="rotate(-14 380 210)"/>
+<rect x="300" y="380" width="160" height="100" rx="12" fill="#1e88e5" transform="rotate(14 380 430)"/>
+<rect x="250" y="270" width="90" height="100" rx="10" fill="#8e24aa"/>
+</g>
+<!-- cockpit -->
+<circle cx="560" cy="320" r="30" fill="#b3e5fc" stroke="#fff" stroke-width="5"/>
+<path d="M545 312q10 -14 26 -4" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<!-- gems on cards -->
+<g fill="#fff" opacity=".9"><path d="M390 300l18 20l-18 20l-18 -20z"/><circle cx="295" cy="320" r="14"/></g>
+</svg>

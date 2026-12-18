@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-18.mp4",
+ "music": "space",
+ "scenes": [
+  {
+   "html": "<h1>Rubber bands<br>and hope.</h1><img class=\"art\" src=\"ART:rubber-band-deck\">",
+   "say": "Your buddy shows up to game night with a deck held together by a rubber band and hope."
+  },
+  {
+   "html": "<img src=\"ART:sparkle-bg\" style=\"position:absolute;inset:0;width:100%;height:100%;z-index:-1\"><h1>Join the<br>dark side.</h1><img class=\"art\" src=\"ART:foil-fan\"><div class=\"sub\">We have foils.</div>",
+   "say": "But you've felt the pull of the dark side. And the dark side has foils."
+  },
+  {
+   "html": "<h1>Build it at<br>lightspeed.</h1><img class=\"art\" src=\"ART:card-starship\"><div class=\"card\"><div class=\"sub\">Free decklist optimizer</div><div class=\"fine\">Picks from every single we have in stock.<br>Cheapest copies, foils or non-foils.</div></div>",
+   "say": "So crack some packs, grab singles, and toss your list in our free optimizer."
+  },
+  {
+   "html": "<h1>Then make your<br>friends cry.</h1><img class=\"art\" src=\"ART:crying-nerd\" style=\"width:620px\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div>",
+   "say": "Sleeves before leaves dot com. Then go make your nerd friends cry at game night."
+  }
+ ]
+}

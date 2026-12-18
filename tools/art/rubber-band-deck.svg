@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<ellipse cx="400" cy="520" rx="300" ry="18" fill="#000" opacity=".2"/>
+<!-- messy stack of cards -->
+<g stroke="#fff" stroke-width="4">
+<rect x="250" y="250" width="200" height="270" rx="14" fill="#8d6e63" transform="rotate(-9 350 385)"/>
+<rect x="300" y="240" width="200" height="270" rx="14" fill="#90a4ae" transform="rotate(7 400 375)"/>
+<rect x="280" y="230" width="200" height="270" rx="14" fill="#a1887f" transform="rotate(-3 380 365)"/>
+<rect x="320" y="225" width="200" height="270" rx="14" fill="#b0bec5" transform="rotate(12 420 360)"/>
+</g>
+<!-- bent corner -->
+<path d="M500 250l40 -30l-10 50z" fill="#cfd8dc" stroke="#fff" stroke-width="3"/>
+<!-- tape patch -->
+<rect x="300" y="300" width="110" height="34" rx="4" fill="#fff59d" opacity=".9" transform="rotate(-20 355 317)"/>
+<!-- rubber band -->
+<path d="M235 360q165 -40 300 20" fill="none" stroke="#e53935" stroke-width="12" stroke-linecap="round"/>
+<path d="M240 395q160 -30 295 25" fill="none" stroke="#c62828" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+<!-- sad face on top card -->
+<circle cx="385" cy="420" r="9" fill="#37474f"/><circle cx="445" cy="425" r="9" fill="#37474f"/>
+<path d="M385 470q30 -24 60 2" fill="none" stroke="#37474f" stroke-width="7" stroke-linecap="round"/>
+<!-- sweat drop -->
+<path d="M470 395q10 18 0 28q-12 -8 0 -28z" fill="#4fc3f7"/>
+<!-- little "hope" sparkle -->
+<g fill="#fff59d"><path d="M600 180l10 26l26 10l-26 10l-10 26l-10 -26l-26 -10l26 -10z"/><path d="M180 220l6 16l16 6l-16 6l-6 16l-6 -16l-16 -6l16 -6z"/></g>
+<text x="618" y="290" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#fff" transform="rotate(8 618 290)">hope?</text>
+</svg>
