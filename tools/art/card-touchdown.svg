@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<!-- field -->
+<path d="M0 360 L800 360 L800 560 L0 560 Z" fill="#43a047"/>
+<g stroke="#fff" stroke-width="6" opacity=".85">
+<path d="M60 560 L160 360 M260 560 L300 360 M500 560 L460 360 M740 560 L640 360"/>
+<path d="M0 470 L800 470" opacity=".6"/>
+</g>
+<!-- goalpost -->
+<g fill="#fdd835">
+<rect x="390" y="230" width="20" height="150" rx="6"/>
+<rect x="250" y="215" width="300" height="22" rx="8"/>
+<rect x="250" y="40" width="20" height="190" rx="6"/>
+<rect x="530" y="40" width="20" height="190" rx="6"/>
+</g>
+<!-- flying football with speed lines -->
+<g stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8">
+<path d="M150 210 L230 180 M140 250 L225 215 M165 170 L235 150"/>
+</g>
+<g transform="translate(330 140) rotate(-25)">
+<ellipse cx="0" cy="0" rx="78" ry="46" fill="#8d4a2b" stroke="#5d2e17" stroke-width="5"/>
+<path d="M-40 0 H40" stroke="#fff" stroke-width="6"/>
+<path d="M-24 -10 V10 M-8 -10 V10 M8 -10 V10 M24 -10 V10" stroke="#fff" stroke-width="5"/>
+</g>
+<!-- cards bursting like confetti -->
+<g stroke="#fff" stroke-width="4">
+<rect x="560" y="80" width="70" height="100" rx="8" fill="#ff8f00" transform="rotate(20 595 130)"/>
+<rect x="630" y="170" width="70" height="100" rx="8" fill="#1e88e5" transform="rotate(-15 665 220)"/>
+<rect x="110" y="40" width="70" height="100" rx="8" fill="#8e24aa" transform="rotate(-25 145 90)"/>
+<rect x="40" y="250" width="70" height="100" rx="8" fill="#e53935" transform="rotate(12 75 300)"/>
+<rect x="660" y="20" width="60" height="86" rx="8" fill="#fdd835" transform="rotate(35 690 63)"/>
+</g>
+<g fill="#fff">
+<path d="M520 300l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/>
+<path d="M230 300l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/>
+<path d="M720 320l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+</g>
+</svg>
