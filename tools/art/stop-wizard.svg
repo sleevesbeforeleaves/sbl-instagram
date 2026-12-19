@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+<ellipse cx="450" cy="535" rx="400" ry="16" fill="#000" opacity=".22"/>
+<!-- box on right -->
+<g transform="rotate(-4 700 450)"><rect x="590" y="400" width="210" height="125" rx="8" fill="#c68a4f" stroke="#8d5a2b" stroke-width="5"/><rect x="590" y="400" width="210" height="30" fill="#b3743a"/><rect x="665" y="400" width="60" height="30" fill="#e8d9a8"/>
+<g stroke="#fff" stroke-width="3"><rect x="610" y="352" width="46" height="66" rx="5" fill="#e53935"/><rect x="662" y="340" width="46" height="66" rx="5" fill="#8e24aa"/><rect x="714" y="354" width="46" height="66" rx="5" fill="#fdd835"/></g>
+<rect x="590" y="430" width="210" height="95" fill="#c68a4f" stroke="#8d5a2b" stroke-width="5"/></g>
+<!-- staff -->
+<path d="M150 90 L110 530" stroke="#6d4c41" stroke-width="16" stroke-linecap="round"/>
+<circle cx="152" cy="80" r="26" fill="#4fc3f7" stroke="#0277bd" stroke-width="6"/>
+<path d="M140 70l12-14 8 16" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<!-- robe -->
+<path d="M230 250q80-50 170 0l50 270h-270z" fill="#6a1b9a" stroke="#38006b" stroke-width="5"/>
+<path d="M300 260l15 250M360 262l-12 250" stroke="#8e24aa" stroke-width="6" fill="none"/>
+<g fill="#fdd835"><circle cx="290" cy="380" r="9"/><circle cx="380" cy="430" r="9"/><circle cx="330" cy="480" r="9"/></g>
+<!-- stop hand -->
+<path d="M395 290q70 10 105-30" stroke="#6a1b9a" stroke-width="40" stroke-linecap="round" fill="none"/>
+<circle cx="520" cy="250" r="34" fill="#ffcc80" stroke="#bf8f4a" stroke-width="4"/>
+<g stroke="#ffcc80" stroke-width="13" stroke-linecap="round"><path d="M505 225l-6-38M522 220l2-44M540 226l12-38M552 248l30-22"/></g>
+<!-- staff arm -->
+<path d="M245 290q-50 -10 -88 -20" stroke="#6a1b9a" stroke-width="38" stroke-linecap="round" fill="none"/>
+<circle cx="142" cy="268" r="24" fill="#ffcc80" stroke="#bf8f4a" stroke-width="4"/>
+<!-- head -->
+<circle cx="320" cy="200" r="66" fill="#ffcc80"/>
+<path d="M255 195q70 30 130 0q-8 24-65 32q-52-6-65-32z" fill="#6d4c41"/>
+<!-- hat -->
+<path d="M240 160q20-18 80-18q70 0 85 22q-10 10-85 10q-70 0-80-14z" fill="#4a148c" stroke="#38006b" stroke-width="4"/>
+<path d="M270 152q30-110 120-130q-20 50-30 130z" fill="#6a1b9a" stroke="#38006b" stroke-width="4"/>
+<path d="M388 24q22 6 28 36" stroke="#6a1b9a" stroke-width="22" stroke-linecap="round" fill="none"/>
+<circle cx="322" cy="150" r="10" fill="#fdd835"/>
+<!-- glasses + angry brows -->
+<circle cx="296" cy="208" r="19" fill="#fff" stroke="#212121" stroke-width="6"/><circle cx="342" cy="208" r="19" fill="#fff" stroke="#212121" stroke-width="6"/><path d="M315 208h8" stroke="#212121" stroke-width="6"/>
+<circle cx="300" cy="209" r="6" fill="#212121"/><circle cx="346" cy="209" r="6" fill="#212121"/>
+<path d="M272 178l40 14M368 178l-40 14" stroke="#4e342e" stroke-width="8" stroke-linecap="round"/>
+<path d="M300 246q20 -14 40 0" stroke="#8e2424" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>
