@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-20.mp4",
+ "music": "fantasy",
+ "scenes": [
+  {
+   "html": "<h1>Tomorrow:<br>the LONGEST<br>night of the year</h1><img class=\"art\" src=\"ART:longest-night-table\">",
+   "say": "Big news, nerds. Tomorrow is the longest night of the whole year."
+  },
+  {
+   "html": "<img src=\"ART:sparkle-bg\" style=\"position:absolute;inset:0;width:100%;height:100%;z-index:-1\"><h1>Normal people:<br>so gloomy.<br>Us: MAX<br>GAME NIGHT</h1><div class=\"pill\">Roll for initiative</div>",
+   "say": "Normal people think that's gloomy. We think it's the most game night we get all year. Roll for initiative."
+  },
+  {
+   "html": "<h1>Prep before<br>sundown.</h1><img class=\"art\" src=\"ART:foil-fan\"><div class=\"card\"><div class=\"sub\">Free decklist optimizer</div><div class=\"fine\">Picks from every single we have in stock.<br>Cheapest copies, foils or non-foils.</div></div>",
+   "say": "So crack a few packs, grab your singles, and toss your list into our free optimizer."
+  },
+  {
+   "html": "<h1>Then make your<br>friends cry<br>till sunrise.</h1><img class=\"art\" src=\"ART:crying-nerd\" style=\"width:600px\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\">Selling? 70% in store credit<br>on $5+ cards &amp; collections</div>",
+   "say": "Sleeves before leafs dot com. Then make your friends cry till sunrise."
+  }
+ ]
+}
