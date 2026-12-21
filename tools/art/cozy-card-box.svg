@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<ellipse cx="400" cy="490" rx="300" ry="16" fill="#000" opacity=".2"/>
+<!-- box back -->
+<path d="M120 250 L680 250 L680 470 L120 470Z" fill="#c68642" stroke="#7a4a1c" stroke-width="8"/>
+<!-- card with face -->
+<g transform="rotate(-4 400 230)">
+<rect x="290" y="30" width="220" height="310" rx="18" fill="#fdd835" stroke="#fff" stroke-width="8"/>
+<rect x="310" y="52" width="180" height="150" rx="10" fill="#ff8f00" opacity=".55"/>
+<circle cx="360" cy="110" r="20" fill="#fff"/><circle cx="440" cy="110" r="20" fill="#fff"/>
+<circle cx="364" cy="114" r="9" fill="#222"/><circle cx="436" cy="114" r="9" fill="#222"/>
+<path d="M365 160q35 28 70 0" fill="none" stroke="#222" stroke-width="7" stroke-linecap="round"/>
+<circle cx="335" cy="145" r="12" fill="#ff5252" opacity=".5"/><circle cx="465" cy="145" r="12" fill="#ff5252" opacity=".5"/>
+<!-- scarf -->
+<rect x="296" y="205" width="208" height="38" rx="16" fill="#e53935"/>
+<rect x="296" y="205" width="208" height="12" rx="6" fill="#fff" opacity=".35"/>
+<path d="M330 235 l0 80 q0 14 24 14 q24 0 24 -14 l0 -80z" fill="#e53935"/>
+<path d="M330 270h48M330 295h48" stroke="#fff" stroke-width="7" opacity=".6"/>
+</g>
+<!-- bubble wrap front -->
+<path d="M100 320 L700 320 L700 480 L100 480Z" fill="#b3e5fc" opacity=".85" stroke="#fff" stroke-width="6"/>
+<g fill="#fff" opacity=".7">
+<circle cx="140" cy="350" r="16"/><circle cx="190" cy="350" r="16"/><circle cx="240" cy="350" r="16"/><circle cx="290" cy="350" r="16"/><circle cx="340" cy="350" r="16"/><circle cx="390" cy="350" r="16"/><circle cx="440" cy="350" r="16"/><circle cx="490" cy="350" r="16"/><circle cx="540" cy="350" r="16"/><circle cx="590" cy="350" r="16"/><circle cx="640" cy="350" r="16"/>
+<circle cx="165" cy="400" r="16"/><circle cx="215" cy="400" r="16"/><circle cx="265" cy="400" r="16"/><circle cx="315" cy="400" r="16"/><circle cx="365" cy="400" r="16"/><circle cx="415" cy="400" r="16"/><circle cx="465" cy="400" r="16"/><circle cx="515" cy="400" r="16"/><circle cx="565" cy="400" r="16"/><circle cx="615" cy="400" r="16"/>
+<circle cx="140" cy="450" r="16"/><circle cx="190" cy="450" r="16"/><circle cx="240" cy="450" r="16"/><circle cx="290" cy="450" r="16"/><circle cx="340" cy="450" r="16"/><circle cx="390" cy="450" r="16"/><circle cx="440" cy="450" r="16"/><circle cx="490" cy="450" r="16"/><circle cx="540" cy="450" r="16"/><circle cx="590" cy="450" r="16"/><circle cx="640" cy="450" r="16"/>
+</g>
+<!-- tape -->
+<rect x="360" y="236" width="80" height="30" fill="#d7ccc8" opacity=".0"/>
+</svg>
