@@ -14,7 +14,7 @@ div,img.a{{position:absolute;left:0;right:0}}
 .pill{{top:1075px;left:70px;right:70px;background:#fff;color:#1b3d1d;border-radius:36px;padding:12px 16px;font-size:25px;font-weight:800;line-height:1.25}}
 .f{{top:1226px;font-size:28px;font-weight:600;color:#d8efd6}} .g{{top:1266px;font-size:38px;font-weight:800}}</style>
 <div class=brand><img src="{R}/emblem.png">Sleeves Before Leaves</div>
-<div class=s>We bought a collection today.<br>Look what was inside:</div>
+<div class=s>We just bought a collection.<br>Look what was inside:</div>
 <div class=ph><img src="file:///tmp/a_c.png" style="left:30px"><img src="file:///tmp/b_c.png" style="right:30px"></div>
 <div class=p>IT'S SUPER EFFECTIVE</div>
 <div class=p2>...against your wallet. ⚡</div>
