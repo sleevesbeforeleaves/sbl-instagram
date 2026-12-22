@@ -74,7 +74,7 @@ def main(spec_path):
             page.wait_for_timeout(300)
             png = os.path.join(tmp, f"s{i}.png")
             page.screenshot(path=png)
-            audio, sr = k.create(sc["say"], voice=VOICE, speed=float(os.environ.get("SBL_SPEED", "1.0")), lang="en-us")
+            audio, sr = k.create(sc["say"], voice=VOICE, speed=float(sc.get("speed", os.environ.get("SBL_SPEED", "1.0"))), lang="en-us")
             if sc.get("shh"):
                 # TTS reads "shh" as letters, so synthesize a real hushing "shhh" (band-passed noise) before the line
                 import numpy as np

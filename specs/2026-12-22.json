@@ -4,15 +4,16 @@
  "scenes": [
   {
    "html": "<h1>The city sleeps.<br>One nerd<br>broods.</h1><img class=\"art\" src=\"ART:rooftop-brood-nerd\"><div class=\"sub\">Staring at his deck.<br>Dramatically.</div>",
-   "say": "While the city sleeps, one nerd broods on a rooftop, staring at his deck."
+   "say": "Tonight, one nerd broods on a rooftop, staring at his deck."
   },
   {
-   "html": "<h1>Why so<br>serious?</h1><img class=\"art\" src=\"ART:rubber-band-deck\"><div class=\"sub\">His buddy beat him with<br>a deck held together by tape.</div>",
-   "say": "Why so serious? His buddy beat him with a deck held together by tape."
+   "html": "<h1>Why so<br>serious?</h1><img class=\"art\" src=\"ART:sinister-grin-nerd\"><div class=\"sub\">*evil cackling*<br>You lost to a deck<br>held together by TAPE.</div>",
+   "say": "Because his buddy leaned in, grinning. Why... so... serious? Ha ha ha ha! You lost to a deck made of tape.",
+   "speed": 0.88
   },
   {
    "html": "<h1>Now he's<br>vengeance.</h1><img class=\"art\" src=\"ART:card-signal\"><div class=\"sub\">Cracks packs. Grabs singles.<br>Hits FOLLOW like it's<br>a signal in the sky.</div>",
-   "say": "So now he's vengeance. He cracks packs, grabs singles, and follows us."
+   "say": "Now he's vengeance. He cracks packs, grabs singles, and follows us."
   },
   {
    "html": "<h1>Then make your<br>friends CRY.</h1><img class=\"art\" src=\"ART:crying-nerd\" style=\"width:560px\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"pill\" style=\"margin-top:24px;font-size:44px;white-space:nowrap\">Follow @sleevesbeforeleaves</div><div class=\"sub\" style=\"font-size:36px;margin-top:20px\">Orders ship in 1-2 business days.<br>Sell us cards $5+: 70% store credit or 65% cash.<br>Final offer depends on condition.</div>",
