@@ -4,7 +4,7 @@
  "scenes": [
   {
    "html": "<h1>The city sleeps.<br>One nerd<br>broods.</h1><img class=\"art\" src=\"ART:rooftop-brood-nerd\"><div class=\"sub\">Staring at his deck.<br>Dramatically.</div>",
-   "say": "Tonight, one nerd broods on a rooftop, staring at his deck."
+   "say": "One nerd broods on a rooftop, staring at his deck."
   },
   {
    "html": "<h1>Why so<br>serious?</h1><img class=\"art\" src=\"ART:sinister-grin-nerd\"><div class=\"sub\">*evil cackling*<br>You lost to a deck<br>held together by TAPE.</div>",
@@ -16,8 +16,8 @@
    "say": "Now he's vengeance. He cracks packs, grabs singles, and follows us."
   },
   {
-   "html": "<h1>Then make your<br>friends CRY.</h1><img class=\"art\" src=\"ART:crying-nerd\" style=\"width:560px\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"pill\" style=\"margin-top:24px;font-size:44px;white-space:nowrap\">Follow @sleevesbeforeleaves</div><div class=\"sub\" style=\"font-size:36px;margin-top:20px\">Orders ship in 1-2 business days.<br>Sell us cards $5+: 70% store credit or 65% cash.<br>Final offer depends on condition.</div>",
-   "say": "Sleeves before leafs dot com. Then go make your friends cry at game night."
+   "html": "<h1>Who's serious<br>now?</h1><img class=\"art\" src=\"ART:villain-nerd-crying\" style=\"width:560px\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"pill\" style=\"margin-top:24px;font-size:44px;white-space:nowrap\">Follow @sleevesbeforeleaves</div><div class=\"sub\" style=\"font-size:36px;margin-top:20px\">Orders ship in 1-2 business days.<br>Sell us cards $5+: 70% store credit or 65% cash.<br>Final offer depends on condition.</div>",
+   "say": "Who's serious now? Sleeves before leafs dot com. Go make your friends cry at game night."
   }
  ]
 }
