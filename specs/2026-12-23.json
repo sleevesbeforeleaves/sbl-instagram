@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-23.mp4",
+ "music": "spooky",
+ "scenes": [
+  {
+   "html": "<h1>Christmas<br>Eve Eve.<br>Three ghosts!</h1><img class=\"art\" src=\"ART:card-ghosts\"><div class=\"sub\">A nerd fell asleep<br>on his deck. Classic.</div>",
+   "say": "Christmas Eve eve. A nerd naps on his deck. Then, three ghosts."
+  },
+  {
+   "html": "<h1>The Ghost of<br>Game Night<br>Past</h1><img class=\"art\" src=\"ART:rubber-band-deck\"><div class=\"sub\">Your old deck.<br>One rubber band. Zero hope.</div>",
+   "say": "Ghost one shows him his old deck. One sad rubber band."
+  },
+  {
+   "html": "<h1>The Ghost of<br>Game Night<br>Yet to Come</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"sub\">Cracked packs. Grabbed singles.<br>Ran the list through our<br>FREE decklist optimizer.</div>",
+   "say": "The last ghost shows his friends, crying. He cracked packs, grabbed singles, and used our optimizer."
+  },
+  {
+   "html": "<div class=\"pill\" style=\"margin:0 0 30px\">Happy Holidays!</div><h1>Now go make<br>your friends<br>cry.</h1><img class=\"art\" src=\"ART:foil-fan\" style=\"width:560px\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\" style=\"font-size:36px;margin-top:20px\">Free decklist optimizer on the site.<br>Sell us cards $5+: 70% store credit or 65% cash.<br>Final offer depends on condition.</div>",
+   "say": "Happy Holidays from sleeves before leafs dot com. Now go make your friends cry at game night."
+  }
+ ]
+}
