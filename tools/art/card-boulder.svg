@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<!-- a giant rolling boulder made of bulk cards chasing a panicked nerd down a closet hallway -->
+<rect x="0" y="0" width="800" height="560" rx="24" fill="#4e342e"/>
+<rect x="0" y="440" width="800" height="120" fill="#6d4c41"/>
+<rect x="0" y="436" width="800" height="8" fill="#3e2723"/>
+<!-- hanging coats in the background -->
+<g opacity=".55">
+<rect x="40" y="40" width="720" height="8" rx="4" fill="#a1887f"/>
+<path d="M90 48h70l15 150h-100z" fill="#7b1fa2"/>
+<path d="M600 48h80l18 170h-116z" fill="#1565c0"/>
+<path d="M700 48h50l10 120h-70z" fill="#c62828"/>
+</g>
+<!-- dust puffs -->
+<g fill="#d7ccc8" opacity=".8">
+<circle cx="560" cy="440" r="26"/><circle cx="600" cy="450" r="18"/><circle cx="530" cy="452" r="16"/>
+<circle cx="740" cy="445" r="22"/><circle cx="770" cy="455" r="14"/>
+</g>
+<!-- motion lines behind the boulder -->
+<g stroke="#ffcc80" stroke-width="8" stroke-linecap="round" opacity=".7">
+<line x1="700" y1="200" x2="780" y2="200"/><line x1="720" y1="260" x2="790" y2="260"/><line x1="705" y1="320" x2="785" y2="320"/>
+</g>
+<!-- the card boulder -->
+<g transform="translate(520 290)">
+<circle r="160" fill="#8d6e63"/>
+<g stroke="#fff" stroke-width="5">
+<rect x="-150" y="-60" width="72" height="100" rx="8" fill="#e53935" transform="rotate(-25)"/>
+<rect x="-90" y="-150" width="72" height="100" rx="8" fill="#fdd835" transform="rotate(10)"/>
+<rect x="10" y="-155" width="72" height="100" rx="8" fill="#43a047" transform="rotate(30)"/>
+<rect x="70" y="-60" width="72" height="100" rx="8" fill="#1e88e5" transform="rotate(-15)"/>
+<rect x="-40" y="-50" width="72" height="100" rx="8" fill="#8e24aa" transform="rotate(5)"/>
+<rect x="-130" y="40" width="72" height="100" rx="8" fill="#fb8c00" transform="rotate(20)"/>
+<rect x="-20" y="55" width="72" height="100" rx="8" fill="#00acc1" transform="rotate(-30)"/>
+<rect x="60" y="40" width="72" height="100" rx="8" fill="#f06292" transform="rotate(12)"/>
+<rect x="-70" y="-110" width="72" height="100" rx="8" fill="#7cb342" transform="rotate(-40)"/>
+</g>
+<text x="0" y="12" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="46" fill="#fff" text-anchor="middle" stroke="#3e2723" stroke-width="3" paint-order="stroke">BULK</text>
+</g>
+<!-- the panicked nerd running left -->
+<g transform="translate(190 300)">
+<!-- legs mid-run -->
+<path d="M-10 70l-50 60" stroke="#263238" stroke-width="26" stroke-linecap="round"/>
+<path d="M15 70l40 55" stroke="#263238" stroke-width="26" stroke-linecap="round"/>
+<ellipse cx="-66" cy="136" rx="26" ry="12" fill="#fff"/>
+<ellipse cx="62" cy="130" rx="26" ry="12" fill="#fff"/>
+<!-- body (green hoodie) -->
+<rect x="-45" y="-30" width="90" height="115" rx="36" fill="#2e7d32" transform="rotate(-12)"/>
+<!-- arms flailing -->
+<path d="M-30 -5l-70 -50" stroke="#2e7d32" stroke-width="24" stroke-linecap="round"/>
+<path d="M30 0l60 -60" stroke="#2e7d32" stroke-width="24" stroke-linecap="round"/>
+<circle cx="-104" cy="-58" r="15" fill="#f1c27d"/>
+<circle cx="94" cy="-64" r="15" fill="#f1c27d"/>
+<!-- roll of wrapping paper flying from his hand -->
+<g transform="translate(-130 -95) rotate(-30)">
+<rect x="-14" y="-60" width="28" height="120" rx="12" fill="#e53935"/>
+<g stroke="#fff" stroke-width="6"><line x1="-14" y1="-35" x2="14" y2="-45"/><line x1="-14" y1="0" x2="14" y2="-10"/><line x1="-14" y1="35" x2="14" y2="25"/></g>
+</g>
+<!-- head looking back in panic -->
+<circle cx="10" cy="-80" r="50" fill="#f1c27d"/>
+<path d="M-38 -95q10-45 50-45q42 0 48 40q-20-18-50-18q-25 0-48 23z" fill="#5d4037"/>
+<g fill="none" stroke="#263238" stroke-width="6">
+<circle cx="-5" cy="-82" r="16" fill="#fff"/><circle cx="35" cy="-82" r="16" fill="#fff"/><line x1="11" y1="-82" x2="19" y2="-82"/>
+</g>
+<circle cx="0" cy="-82" r="6" fill="#263238"/><circle cx="40" cy="-82" r="6" fill="#263238"/>
+<ellipse cx="18" cy="-48" rx="14" ry="11" fill="#263238"/>
+<!-- sweat drops -->
+<path d="M-50 -110q-8 14 0 18q8-4 0-18z" fill="#4fc3f7"/>
+<path d="M70 -120q-8 14 0 18q8-4 0-18z" fill="#4fc3f7"/>
+</g>
+</svg>
