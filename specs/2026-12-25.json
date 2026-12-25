@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-25.mp4",
+ "music": "calm",
+ "scenes": [
+  {
+   "html": "<div class=\"pill\" style=\"margin:0 0 30px\">Merry Christmas!</div><h1>Christmas<br>morning.</h1><img class=\"art\" src=\"ART:fireplace-game-night\"><div class=\"sub\">The fire's going.<br>The family's all here.</div>",
+   "say": "So it's Christmas morning, and the whole family's piled into the living room."
+  },
+  {
+   "html": "<h1>Shaking every<br>present like a<br>booster pack</h1><img class=\"art\" src=\"ART:gift-of-cards\"><div class=\"sub\">Come on... foil... foil...</div>",
+   "say": "You're shaking every present like it's a booster pack... praying for a foil."
+  },
+  {
+   "html": "<h1>Your cousin<br>pulls the best<br>card. First try.</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"sub\">Beginner's luck strikes again.</div>",
+   "say": "Then your little cousin opens his first pack... and pulls the best card at the table."
+  },
+  {
+   "html": "<img src=\"ART:sparkle-bg\" style=\"position:absolute;inset:0;width:100%;height:100%;z-index:-1\"><h1>Happy<br>Holidays,<br>nerds!</h1><img class=\"art\" src=\"ART:foil-fan\" style=\"width:560px\"><div class=\"sub\">May every pack you crack<br>be a foil.</div>",
+   "say": "Happy Holidays from all of us at sleeves before leafs! May every pack you crack be a foil."
+  }
+ ]
+}
