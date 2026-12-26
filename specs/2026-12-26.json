@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-26.mp4",
+ "music": "space",
+ "scenes": [
+  {
+   "html": "<h1>Captain's log:<br>day after<br>Christmas.</h1><img class=\"art\" src=\"ART:captain-chair-triplicate\"><div class=\"sub\">Same card.<br>THREE times.</div>",
+   "say": "Captain's log, day after Christmas. So... you unwrapped the same card. Three times."
+  },
+  {
+   "html": "<h1>Your mission:<br>sell us the<br>extras.</h1><div class=\"card\" style=\"margin-top:40px\"><div class=\"sub\">1. Pick your cards</div><div class=\"sub\">2. Get our offer</div><div class=\"sub\">3. Ship them USPS</div><div class=\"sub\">4. Get paid!</div><div class=\"fine\">Wait for our offer before you ship.<br>Paid within 3 days of us getting them:<br>PayPal, Venmo, Cash App, Zelle or store credit.</div></div>",
+   "say": "Okay, here's the mission. Pick your cards, get our offer, ship us your cards, and get paid."
+  },
+  {
+   "html": "<h1>Take store<br>credit, captain.</h1><div class=\"card\" style=\"margin-top:40px\"><div class=\"sub\">Cards worth $5+ and collections:</div><div class=\"big\">70%</div><div class=\"sub\">in store credit, or 65% cash</div><div class=\"fine\">We buy bulk too.<br>Final offer depends on condition.</div></div>",
+   "say": "Honestly? Take the store credit. It gets you more than cash."
+  },
+  {
+   "html": "<h1>Now boldly go<br>destroy some<br>decks.</h1><img class=\"art\" src=\"ART:card-starship\" style=\"width:600px\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\" style=\"font-size:38px;margin-top:20px\">We buy your cards too!</div>",
+   "say": "Sleeves before leafs dot com. Now boldly go destroy your opponents' decks in style."
+  }
+ ]
+}
