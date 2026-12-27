@@ -1,0 +1,26 @@
+{
+ "out": "videos/2026-12-27.mp4",
+ "music": "adventure",
+ "scenes": [
+  {
+   "html": "<h1>Pokémon<br>trivia time!</h1><div class=\"sub\">What came first:<br>the card game or the TV show?</div><img class=\"art\" src=\"ART:tv-vs-pack\">",
+   "say": "Okay, Pokémon trivia! What came first... the cards, or the show?"
+  },
+  {
+   "html": "<h1>So we fired up<br>the time machine.</h1><img class=\"art\" src=\"ART:card-time-portal\"><div class=\"sub\">Great Scott!</div>",
+   "say": "So we fired up the time machine to check. Great Scott!"
+  },
+  {
+   "html": "<div class=\"sub\" style=\"margin-top:0\">Answer:</div><h1>THE CARDS!</h1><div class=\"card\" style=\"margin-top:40px\"><div class=\"big\">1996</div><div class=\"sub\">Pokémon TCG<br>launched in Japan</div><div class=\"fine\">October 1996. The TV anime premiered<br>in Japan in April 1997.</div></div>",
+   "say": "Yep... the cards! They beat the show by months."
+  },
+  {
+   "html": "<h1>No time<br>machine needed.</h1><img class=\"art\" src=\"ART:speedy-box\"><div class=\"pill\">Ships in 1-2<br>business days</div>",
+   "say": "No time machine needed, though. We ship in one to two business days."
+  },
+  {
+   "html": "<h1>Now go make<br>your friends cry.</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div>",
+   "say": "Sleeves before leafs dot com. Now go make your friends cry at game night."
+  }
+ ]
+}
