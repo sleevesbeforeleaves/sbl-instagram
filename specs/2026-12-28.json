@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-28.mp4",
+ "music": "space",
+ "scenes": [
+  {
+   "html": "<h1>New Year's<br>resolution:<br>sell the extras.</h1><img class=\"art\" src=\"ART:party-nerd-box\">",
+   "say": "So, New Year's is almost here, and your resolution? Selling us your extra cards."
+  },
+  {
+   "html": "<img src=\"ART:sparkle-bg\" style=\"position:absolute;inset:0;width:100%;height:100%;z-index:-1\"><h1>Attention,<br>passengers!</h1><img class=\"art\" src=\"ART:hyperspace-box\"><div class=\"sub\">Pre-hyperspace<br>safety briefing</div>",
+   "say": "Okay, passengers! Before your cards jump to hyperspace, quick safety briefing."
+  },
+  {
+   "html": "<h1>Loose cards?<br>Bad feeling<br>about this.</h1><div class=\"card\" style=\"margin-top:40px\"><div class=\"sub\">1. Wait for our offer</div><div class=\"sub\">2. Cards on edge, tight stacks</div><div class=\"sub\">3. Fill every gap</div><div class=\"sub\">4. Tape every edge</div><div class=\"sub\">5. Ship USPS + send tracking</div></div>",
+   "say": "Loose cards? I've got a bad feeling. Stand them on edge, fill the gaps, and tape it up."
+  },
+  {
+   "html": "<h1>New year,<br>same crying<br>friends.</h1><div class=\"card\" style=\"margin-top:30px\"><div class=\"sub\">Cards worth $5+ and collections:</div><div class=\"big\">70%</div><div class=\"sub\">in store credit, or 65% cash</div><div class=\"fine\">We buy bulk too. Paid within 3 days.<br>Final offer depends on condition.</div></div><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div>",
+   "say": "Sleeves before leafs dot com. Now go wreck your opponents' decks in the new year."
+  }
+ ]
+}
