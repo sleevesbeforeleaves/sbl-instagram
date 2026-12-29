@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-29.mp4",
+ "music": "fantasy",
+ "scenes": [
+  {
+   "html": "<h1>You enter<br>the card shop...</h1><img class=\"art\" src=\"ART:stop-wizard\"><div class=\"sub\">The Dungeon Master<br>looks up slowly.</div>",
+   "say": "So you walk into the card shop, and the Dungeon Master says... roll for initiative."
+  },
+  {
+   "html": "<h1>NATURAL 20!<br>Critical follow.</h1><img class=\"art\" src=\"ART:d20-follow\"><div class=\"sub\">The follow button<br>never stood a chance.</div>",
+   "say": "You roll. Natural twenty! Critical hit, right on the follow button."
+  },
+  {
+   "html": "<h1>Your loot:</h1><img class=\"art\" src=\"ART:gift-of-cards\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\" style=\"margin-top:24px\">Ships in 1-2 business days.</div>",
+   "say": "And your loot? Singles for your deck, packs to crack, and graded cards too."
+  },
+  {
+   "html": "<h1>Quest complete.</h1><img class=\"art\" src=\"ART:d20-follow\" style=\"width:520px\"><div class=\"pill\" style=\"margin-top:24px;font-size:44px;white-space:nowrap\">Follow @sleevesbeforeleaves</div><div class=\"chips\" style=\"margin-top:24px\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\" style=\"font-size:36px;margin-top:20px\">Now go touch some grass.</div>",
+   "say": "Sleeves before leafs dot com. Then go touch some grass after playing with your shiny cardboard."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<rect width="800" height="560" rx="30" fill="#3b1f5c"/>
+<g fill="#ffe082" opacity=".8"><circle cx="70" cy="70" r="5"/><circle cx="730" cy="60" r="4"/><circle cx="120" cy="300" r="3"/><circle cx="690" cy="260" r="5"/><circle cx="560" cy="40" r="3"/></g>
+<rect x="0" y="430" width="800" height="130" fill="#6d4c41"/>
+<rect x="0" y="430" width="800" height="14" fill="#8d6e63"/>
+<g transform="rotate(-10 110 470)"><rect x="60" y="420" width="90" height="125" rx="10" fill="#fff"/><rect x="70" y="430" width="70" height="105" rx="6" fill="#ef5350"/></g>
+<g transform="rotate(12 690 470)"><rect x="640" y="420" width="90" height="125" rx="10" fill="#fff"/><rect x="650" y="430" width="70" height="105" rx="6" fill="#42a5f5"/></g>
+<g stroke="#fff59d" stroke-width="6" stroke-linecap="round" opacity=".9">
+<path d="M190 120l-50-40"/><path d="M170 240h-70"/><path d="M200 350l-55 35"/>
+<path d="M610 120l50-40"/><path d="M630 240h70"/><path d="M600 350l55 35"/>
+</g>
+<polygon points="400,60 560,150 560,330 400,420 240,330 240,150" fill="#8e24aa" stroke="#4a148c" stroke-width="8" stroke-linejoin="round"/>
+<polygon points="400,130 500,300 300,300" fill="#ab47bc" stroke="#4a148c" stroke-width="6" stroke-linejoin="round"/>
+<g stroke="#4a148c" stroke-width="6" stroke-linecap="round">
+<path d="M400 60L400 130"/><path d="M240 150L400 130"/><path d="M560 150L400 130"/>
+<path d="M240 150L300 300"/><path d="M560 150L500 300"/><path d="M240 330L300 300"/><path d="M560 330L500 300"/>
+<path d="M400 420L300 300"/><path d="M400 420L500 300"/>
+</g>
+<text x="400" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="92" fill="#fff59d" stroke="#4a148c" stroke-width="3">20</text>
+<g font-family="Arial,sans-serif" font-weight="bold">
+<rect x="270" y="455" width="260" height="76" rx="38" fill="#fff"/>
+<text x="400" y="506" text-anchor="middle" font-size="38" fill="#2e7d32">+ FOLLOW</text>
+</g>
+</svg>
