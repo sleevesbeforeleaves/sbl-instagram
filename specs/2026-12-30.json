@@ -1,0 +1,22 @@
+{
+ "out": "videos/2026-12-30.mp4",
+ "music": "adventure",
+ "scenes": [
+  {
+   "html": "<h1>Your cart:<br>JUST under $500.</h1><img class=\"art\" src=\"ART:nerd-hauling\"><div class=\"sub\">Shipping is<br>staring you down.</div>",
+   "say": "Okay, picture this. Your cart's just under five hundred bucks, and shipping's giving you that look."
+  },
+  {
+   "html": "<h1>One more pack.<br>For the shipping.</h1><img class=\"art\" src=\"ART:gift-of-cards\"><div class=\"sub\">Obviously.</div>",
+   "say": "So you toss in one more pack to crack. For the shipping. Obviously."
+  },
+  {
+   "html": "<h1>To free shipping...<br>AND BEYOND!</h1><img class=\"art\" src=\"ART:rocket-cart\"><div class=\"sub\">Free shipping on<br>orders over $500.</div>",
+   "say": "And boom! Free shipping... and beyond!"
+  },
+  {
+   "html": "<h1>Ships in 1-2<br>business days.</h1><img class=\"art\" src=\"ART:speedy-box\"><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div><div class=\"sub\" style=\"font-size:40px;margin-top:24px\">Now go destroy your<br>opponents' decks in style.</div>",
+   "say": "Plus it ships in one to two business days. Sleeves before leafs dot com. Now go destroy your opponents' decks in style."
+  }
+ ]
+}

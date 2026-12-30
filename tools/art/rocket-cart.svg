@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<!-- stars -->
+<g fill="#fff"><circle cx="80" cy="70" r="6"/><circle cx="700" cy="60" r="8"/><circle cx="620" cy="140" r="4"/><circle cx="160" cy="180" r="5"/><circle cx="740" cy="300" r="5"/><circle cx="60" cy="300" r="4"/></g>
+<path d="M705 40l8 22 22 8-22 8-8 22-8-22-22-8 22-8z" fill="#fdd835"/>
+<path d="M120 110l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#fdd835"/>
+<g transform="rotate(-24 400 300)">
+<!-- flames -->
+<path d="M150 300c-60-30-110-10-140 0 30 12 80 30 140 20z" fill="#ff7043"/>
+<path d="M160 330c-50 10-90 40-120 60 40-2 90-12 130-35z" fill="#ff7043"/>
+<path d="M155 305c-35-12-65-4-85 4 20 8 50 14 85 8z" fill="#fdd835"/>
+<path d="M165 332c-30 8-55 26-72 40 26-4 55-12 80-28z" fill="#fdd835"/>
+<!-- cards piled in cart -->
+<rect x="250" y="130" width="70" height="100" rx="8" fill="#e53935" stroke="#fff" stroke-width="4" transform="rotate(-16 285 180)"/>
+<rect x="320" y="110" width="70" height="100" rx="8" fill="#1e88e5" stroke="#fff" stroke-width="4" transform="rotate(8 355 160)"/>
+<rect x="395" y="100" width="70" height="100" rx="8" fill="#fdd835" stroke="#fff" stroke-width="4" transform="rotate(-6 430 150)"/>
+<rect x="470" y="115" width="70" height="100" rx="8" fill="#8e24aa" stroke="#fff" stroke-width="4" transform="rotate(14 505 165)"/>
+<rect x="545" y="135" width="70" height="100" rx="8" fill="#43a047" stroke="#fff" stroke-width="4" transform="rotate(22 580 185)"/>
+<rect x="360" y="150" width="70" height="100" rx="8" fill="#ff7043" stroke="#fff" stroke-width="4" transform="rotate(-20 395 200)"/>
+<rect x="440" y="150" width="70" height="100" rx="8" fill="#26c6da" stroke="#fff" stroke-width="4" transform="rotate(4 475 200)"/>
+<!-- cart basket -->
+<path d="M200 220h460l-40 160H240z" fill="#cfd8dc" stroke="#546e7a" stroke-width="8" stroke-linejoin="round"/>
+<g stroke="#546e7a" stroke-width="6"><path d="M280 220l10 160M360 220l5 160M440 220v160M520 220l-5 160M600 220l-10 160"/><path d="M212 270h436M226 325h410"/></g>
+<path d="M200 220l-40-50h-50" fill="none" stroke="#546e7a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M245 380v30h370" fill="none" stroke="#546e7a" stroke-width="8"/>
+<circle cx="290" cy="430" r="24" fill="#37474f"/><circle cx="290" cy="430" r="9" fill="#b0bec5"/>
+<circle cx="570" cy="430" r="24" fill="#37474f"/><circle cx="570" cy="430" r="9" fill="#b0bec5"/>
+<!-- rocket booster under cart -->
+<rect x="150" y="290" width="70" height="60" rx="14" fill="#e53935" stroke="#fff" stroke-width="5"/>
+<!-- free shipping tag -->
+<rect x="500" y="280" width="150" height="60" rx="10" fill="#fff" stroke="#43a047" stroke-width="5"/>
+<text x="575" y="320" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="900" fill="#2e7d32" text-anchor="middle">FREE</text>
+</g>
+</svg>
