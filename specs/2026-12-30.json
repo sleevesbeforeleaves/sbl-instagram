@@ -1,17 +1,17 @@
 {
- "out": "videos/2026-12-30.mp4",
+ "out": "videos/2026-12-30-v2.mp4",
  "music": "adventure",
  "scenes": [
   {
-   "html": "<h1>Your cart:<br>JUST under $500.</h1><img class=\"art\" src=\"ART:nerd-hauling\"><div class=\"sub\">Shipping is<br>staring you down.</div>",
-   "say": "Okay, picture this. Your cart's just under five hundred bucks, and shipping's giving you that look."
+   "html": "<h1>Your cart:<br>JUST under $50<br>in singles.</h1><img class=\"art\" src=\"ART:nerd-hauling\"><div class=\"sub\">Shipping is<br>staring you down.</div>",
+   "say": "Picture this. Your cart's just under fifty bucks in singles, and shipping's giving you that look."
   },
   {
-   "html": "<h1>One more pack.<br>For the shipping.</h1><img class=\"art\" src=\"ART:gift-of-cards\"><div class=\"sub\">Obviously.</div>",
-   "say": "So you toss in one more pack to crack. For the shipping. Obviously."
+   "html": "<h1>One more single.<br>For the shipping.</h1><img class=\"art\" src=\"ART:foil-fan\"><div class=\"sub\">Obviously.</div>",
+   "say": "So you toss in one more single for your deck. For the shipping. Obviously."
   },
   {
-   "html": "<h1>To free shipping...<br>AND BEYOND!</h1><img class=\"art\" src=\"ART:rocket-cart\"><div class=\"sub\">Free shipping on<br>orders over $500.</div>",
+   "html": "<h1>To free shipping...<br>AND BEYOND!</h1><img class=\"art\" src=\"ART:rocket-cart\"><div class=\"sub\">Free shipping on<br>singles over $50.</div>",
    "say": "And boom! Free shipping... and beyond!"
   },
   {
