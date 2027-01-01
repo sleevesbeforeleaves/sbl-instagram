@@ -1,0 +1,22 @@
+{
+ "out": "videos/2027-01-01.mp4",
+ "music": "calm",
+ "scenes": [
+  {
+   "html": "<div class=\"pill\" style=\"margin:0 0 30px\">Happy New Year!</div><h1>January 1st.<br>A fresh start.</h1><div class=\"card\" style=\"margin-top:60px\"><div class=\"sub\" style=\"color:#1b5e20\">Your 2027 record:</div><div class=\"big\" style=\"color:#1b5e20\">0-0</div></div>",
+   "say": "So it's New Year's Day... and your record for the year? Zero and zero."
+  },
+  {
+   "html": "<h1>Technically...<br>UNDEFEATED.</h1><img class=\"art\" src=\"ART:card-touchdown\"><div class=\"sub\">Champion of 2027.<br>Print the t-shirts.</div>",
+   "say": "Which means, technically? You're undefeated. Print the t-shirts."
+  },
+  {
+   "html": "<h1>The streak<br>lasted one<br>game.</h1><img class=\"art\" src=\"ART:crying-nerd\"><div class=\"sub\">0-1. Still a great year.</div>",
+   "say": "Then you play your first game... and the streak lasts exactly one game."
+  },
+  {
+   "html": "<img src=\"ART:sparkle-bg\" style=\"position:absolute;inset:0;width:100%;height:100%;z-index:-1\"><h1>Happy<br>New Year,<br>nerds!</h1><img class=\"art\" src=\"ART:foil-fan\" style=\"width:560px\"><div class=\"sub\">May your win streaks<br>last longer than<br>one game.</div>",
+   "say": "Happy New Year from all of us at sleeves before leafs! May your win streaks last longer than one game."
+  }
+ ]
+}
