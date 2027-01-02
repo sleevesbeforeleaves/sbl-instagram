@@ -1,0 +1,22 @@
+{
+ "out": "videos/2027-01-02.mp4",
+ "music": "calm",
+ "scenes": [
+  {
+   "html": "<h1>Magic<br>trivia time!</h1><div class=\"sub\">What year did Magic:<br>The Gathering first come out?</div><img class=\"art\" src=\"ART:smug-nerd\">",
+   "say": "Okay, Magic trivia! What year did Magic first come out?"
+  },
+  {
+   "html": "<h1>Ancient<br>cardboard beasts</h1><img class=\"art\" src=\"ART:dino-shuffle\"><div class=\"sub\">Older than half<br>your playgroup.</div>",
+   "say": "Here's a hint... this beast is older than half your playgroup."
+  },
+  {
+   "html": "<h1>While you<br>think...</h1><img class=\"art\" src=\"ART:foil-fan\"><div class=\"sub\">Crack packs. Grab singles.<br>Free decklist optimizer.</div>",
+   "say": "While you think, grab your singles with our free deck optimizer."
+  },
+  {
+   "html": "<div class=\"sub\" style=\"margin-top:0\">Answer:</div><div class=\"card\" style=\"margin-top:30px\"><div class=\"big\">1993</div><div class=\"sub\">Magic: The Gathering<br>first released</div><div class=\"fine\">August 1993. The Pokémon TCG launched<br>in Japan in October 1996.</div></div><div class=\"chips\"><span>Singles</span><span>Sealed</span><span>Graded</span></div>",
+   "say": "Nineteen ninety-three! Three years before Pokémon cards. Sleeves before leafs dot com. Now go destroy your opponents' decks in style."
+  }
+ ]
+}
